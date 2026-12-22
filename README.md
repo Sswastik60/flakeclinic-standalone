@@ -40,13 +40,13 @@ Published industry data and software-engineering research quantify how severe th
 4. **Proves determinism across repeated isolated processes.** Every candidate is re-run across **20 latency sweeps (`0–120 ms`)** in fresh child processes before earning a `REVIEW` status.
 5. **Survives hard crashes (`SIGKILL`).** Built on **Omega 1.5.0** with atomic JSON state, append-only JSONL logs, and strict `ESRCH`-only stale lock reclamation. Kill the worker mid-flight, restart, and it resumes from the saved checkpoint without re-running completed steps.
 
-### Two Connected Parts (Clear Separation)
+### Two Connected Parts
 - **This repository (`FlakeClinic-Standalone`)** — the minimal, **Tirion-built Node 24 ESM core engine** with reproducible recovery tests, `Tirion-Session:` commit trailers, and a passing SonarQube Cloud gate on `main`.
-- **Hosted Web Platform ([Open Live Web App](https://app-1ab4-5173.prg1.zerops.app) · [NightShiftHackathon](https://github.com/Sswastik60/NightShiftHackathon))** — the companion full-stack platform and Dusk Wave 3D showcase where judges can connect any public GitHub repository (`#connect`) and review reports (`#report`).
+- **Hosted Web Platform ([Open Live Web App](https://app-1ab4-5173.prg1.zerops.app) · [NightShiftHackathon](https://github.com/Sswastik60/NightShiftHackathon))** — the companion full-stack web app where judges can connect any public GitHub repository (`#connect`) and review reports (`#report`).
 
 ---
 
-## 3. System Architecture (Simple View)
+## 3. System Architecture
 
 ```mermaid
 flowchart LR
@@ -110,12 +110,12 @@ docs/images/                          # Verified screenshots used in this README
 
 ## 5. Screenshots & Verified Proof
 
-### A. Live Web Platform & 3D Showcase (Companion App)
-The [live web app](https://app-1ab4-5173.prg1.zerops.app) lets judges connect any public GitHub repository directly. *(Note: showcase cards illustrate the full companion platform's container/50× vision; `FlakeClinic-Standalone` runs isolated Node child processes with `--proof 20` by default.)*
+### A. Live Web Platform (Companion App)
+The [live web app](https://app-1ab4-5173.prg1.zerops.app) lets judges connect any public GitHub repository directly. *(Note: web app overview cards reflect the companion platform's container/50× vision; `FlakeClinic-Standalone` runs isolated Node child processes with `--proof 20` by default.)*
 
-| Dusk Wave 3D Showcase | 8-Module Glass Stack |
+| Landing Page | Agent Modules |
 |---|---|
-| ![FlakeClinic Dusk Wave 3D Showcase Hero](docs/images/site-showcase-hero.png) | ![FlakeClinic 8-Module Glass Stack](docs/images/site-glass-modules.png) |
+| ![FlakeClinic Landing Page](docs/images/site-showcase-hero.png) | ![FlakeClinic Agent Modules](docs/images/site-glass-modules.png) |
 
 | Live Web App Scanning `flakeclinic-standalone` | Suites & Artifacts Outcome View |
 |---|---|
