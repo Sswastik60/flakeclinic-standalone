@@ -10,7 +10,6 @@ export async function probe(directory, suite, delayMs) {
     FL_EVENT_DELAY_MS: delayMs.toString()
   };
   if (process.env.SystemRoot) env.SystemRoot = process.env.SystemRoot;
-  if (process.env.TEMP) env.TEMP = process.env.TEMP;
 
   return new Promise((resolve, reject) => {
     const proc = spawn(process.execPath, ['--test', `${suite}.test.mjs`], {

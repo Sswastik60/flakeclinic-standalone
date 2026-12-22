@@ -1,5 +1,5 @@
 export const processPayment = (amount) => {
-  const delay = parseInt(process.env.FL_EVENT_DELAY_MS || '0', 10);
+  const delay = Number.parseInt(process.env.FL_EVENT_DELAY_MS || '0', 10);
 
   const payment = {
     status: 'pending',
