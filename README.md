@@ -6,11 +6,11 @@
 [![Node 24 ESM](https://img.shields.io/badge/Node.js-24_ESM-339933?logo=node.js&logoColor=white)](package.json)
 [![Omega Core 1.5.0](https://img.shields.io/badge/Omega_Core-1.5.0-0ea5e9)](package.json)
 [![Tests](https://img.shields.io/badge/npm_test-14%2F14_passing-22c55e)](test/workflow.test.mjs)
-[![Live App](https://img.shields.io/badge/Live_App-Zerops-ff6f59)](https://app-1ab4-5173.prg1.zerops.app)
+[![Live App](https://img.shields.io/badge/Live_App-Open_Now-ff6f59)](https://app-1ab4-5173.prg1.zerops.app)
 
 Built for the **WeMakeDevs Night Shift Hackathon** using **Tirion** as the primary development tool and **@future-agi/omega-core 1.5.0** for checkpointed, crash-resumable agent execution.
 
-**Quick links:** [Live Web App (Zerops)](https://app-1ab4-5173.prg1.zerops.app) · [SonarQube Cloud (`main` — Passed)](https://sonarcloud.io/summary/new_code?id=Sswastik60_flakeclinic-standalone&branch=main) · [Companion Platform Repo](https://github.com/Sswastik60/NightShiftHackathon)
+**Quick links:** [Live Web App](https://app-1ab4-5173.prg1.zerops.app) · [SonarQube Cloud (`main` — Passed)](https://sonarcloud.io/summary/new_code?id=Sswastik60_flakeclinic-standalone&branch=main) · [Companion Platform Repo](https://github.com/Sswastik60/NightShiftHackathon)
 
 ---
 
@@ -42,51 +42,34 @@ Published industry data and software-engineering research quantify how severe th
 
 ### Two Connected Parts (Clear Separation)
 - **This repository (`FlakeClinic-Standalone`)** — the minimal, **Tirion-built Node 24 ESM core engine** with reproducible recovery tests, `Tirion-Session:` commit trailers, and a passing SonarQube Cloud gate on `main`.
-- **Hosted Web Platform ([Zerops Live App](https://app-1ab4-5173.prg1.zerops.app) · [NightShiftHackathon](https://github.com/Sswastik60/NightShiftHackathon))** — the companion full-stack platform and Dusk Wave 3D showcase where judges can connect any public GitHub repository (`#connect`) and review reports (`#report`).
+- **Hosted Web Platform ([Open Live Web App](https://app-1ab4-5173.prg1.zerops.app) · [NightShiftHackathon](https://github.com/Sswastik60/NightShiftHackathon))** — the companion full-stack platform and Dusk Wave 3D showcase where judges can connect any public GitHub repository (`#connect`) and review reports (`#report`).
 
 ---
 
-## 3. System Architecture
+## 3. System Architecture (Simple View)
 
 ```mermaid
-flowchart TB
-  subgraph CLI["CLI Entry — src/cli.mjs"]
-    CMD["run / resume / status"]
-  end
+flowchart LR
+  REPO["Your Repo<br/>with flaky tests"] --> SCOUT["1. Scout<br/>Runs tests many times<br/>in fresh processes"]
+  SCOUT --> DIAG["2. Diagnose<br/>Timing flake or real bug?"]
+  DIAG -- "Real bug" --> QUAR["Quarantine<br/>Flag for humans<br/>(never auto-patched)"]
+  DIAG -- "Timing flake" --> PREP["3. Prepare<br/>Copy to safe folder<br/>& fix timing wait"]
+  PREP --> VERIFY["4. Verify<br/>Re-run 20 times<br/>at 0–120 ms delays"]
+  VERIFY -- "20/20 pass" --> REVIEW["Ready for Review<br/>Diff + proof"]
+  VERIFY -- "Any fail" --> HOLD["Hold<br/>Do not trust patch"]
 
-  subgraph SHIFT["Durable Shift Loop — src/shift.mjs"]
-    LOCK["Atomic wx lockfile (shift.lock)<br/>ESRCH-only stale PID reclaim"]
-    STATE["Atomic state.json + append-only events.jsonl"]
-  end
-
-  subgraph OMEGA["Omega 1.5.0 Workflow — src/workflow.mjs"]
-    S1["1. Scout<br/>Isolated child-process probes<br/>(payments 0–95 ms, invoice 3x)"]
-    S2["2. Diagnose<br/>Classify: flaky vs deterministic<br/>(invoice -> QUARANTINE)"]
-    S3["3. Prepare<br/>Copy to runDir/candidate/<br/>Replace delay(50) -> await payment.done"]
-    S4["4. Verify<br/>20 isolated latency reruns (0–120 ms)<br/>All pass -> REVIEW"]
-    CP["Atomic Checkpoint<br/>omega-cycle.json"]
-  end
-
-  subgraph BENCH["Isolated Bench — src/bench.mjs"]
-    PROC["spawn(node --test suite.test.mjs)<br/>minimal env · 10s timeout · shell: false"]
-  end
-
-  subgraph WEB["Companion Hosted Platform (Zerops)"]
-    UI["Dusk Wave 3D Showcase & Web UI<br/>app-1ab4-5173.prg1.zerops.app"]
-  end
-
-  CMD --> LOCK --> STATE --> S1
-  S1 --> S2 --> S3 --> S4
-  S1 -.-> PROC
-  S4 -.-> PROC
-  S1 --> CP
-  S2 --> CP
-  S3 --> CP
-  S4 --> CP
-  CP -. "SIGKILL -> resume" .-> S4
-  S4 --> STATE
-  UI -. "Connects & scans public repos<br/>(incl. flakeclinic-standalone)" .-> CMD
+  OMEGA["Omega Checkpoints<br/>Saves every step to disk"] -. "If killed (SIGKILL),<br/>resumes where it stopped" .-> VERIFY
+  TIRION["Tirion<br/>Built the engine &<br/>helps fix code"] -.-> PREP
+  SONAR["SonarQube Cloud<br/>Quality gate on main:<br/>Passed"] -.-> REVIEW
 ```
+
+**In plain English:**
+1. **Scout** runs every test repeatedly in clean, separate processes to catch tests that flip between pass and fail.
+2. **Diagnose** checks *why* it failed — **real bugs** are sent straight to **Quarantine** (never touched); **timing flakes** move forward.
+3. **Prepare** copies the test into a safe temporary folder (your original code is never edited) and fixes the bad wait — never using `.skip`.
+4. **Verify** runs the fixed copy **20 times** across different delays (`0–120 ms`). Only `20/20` passes are marked **Ready for Review**.
+5. **Omega** saves a checkpoint after every step, so even if the process is hard-killed (`SIGKILL`), it restarts and picks up right where it left off.
+6. **Tirion** built the core engine, and **SonarQube Cloud** verifies code quality (`Passed` on `main`).
 
 ### Repository Layout
 ```text
@@ -128,15 +111,15 @@ docs/images/                          # Verified screenshots used in this README
 ## 5. Screenshots & Verified Proof
 
 ### A. Live Web Platform & 3D Showcase (Companion App)
-The hosted companion app ([app-1ab4-5173.prg1.zerops.app](https://app-1ab4-5173.prg1.zerops.app)) lets judges connect any public GitHub repository directly. *(Note: showcase cards illustrate the full companion platform's Docker/50× vision; `FlakeClinic-Standalone` runs isolated Node child processes with `--proof 20` by default.)*
+The [live web app](https://app-1ab4-5173.prg1.zerops.app) lets judges connect any public GitHub repository directly. *(Note: showcase cards illustrate the full companion platform's container/50× vision; `FlakeClinic-Standalone` runs isolated Node child processes with `--proof 20` by default.)*
 
 | Dusk Wave 3D Showcase | 8-Module Glass Stack |
 |---|---|
 | ![FlakeClinic Dusk Wave 3D Showcase Hero](docs/images/site-showcase-hero.png) | ![FlakeClinic 8-Module Glass Stack](docs/images/site-glass-modules.png) |
 
-| Live Zerops App Scanning `flakeclinic-standalone` | Suites & Artifacts Outcome View |
+| Live Web App Scanning `flakeclinic-standalone` | Suites & Artifacts Outcome View |
 |---|---|
-| ![Live Zerops App scanning flakeclinic-standalone](docs/images/site-zerops-scan.png) | ![Live Zerops Suites and Artifacts](docs/images/site-zerops-artifacts.png) |
+| ![Live Web App scanning flakeclinic-standalone](docs/images/site-webapp-scan.png) | ![Live Web App Suites and Artifacts](docs/images/site-webapp-artifacts.png) |
 
 ### B. Built with Tirion (Primary Development Tool)
 Native session exports show Tirion building the Standalone core, bench, and repairs. Commits `dce6133`, `3bd925d`, and `d27edb2` carry `Tirion-Session:` trailers linking 11 completed sessions from a private local index of 19 records *(kept out of the public repo because raw event streams contain local paths/metadata)*.
