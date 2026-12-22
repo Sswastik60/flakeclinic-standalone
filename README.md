@@ -64,6 +64,14 @@ src/
 
 ---
 
+## Live Web Platform & Showcase
+This repository is the minimal, Tirion-built core engine with reproducible recovery tests and a passing SonarQube Cloud gate on `main`. For the hosted web experience where you can connect any GitHub repository and inspect reports:
+
+* **Live web app (Zerops):** [https://app-1ab4-5173.prg1.zerops.app](https://app-1ab4-5173.prg1.zerops.app) *(connect a repo at `#connect`, inspect reports at `#report`)*
+* **Full platform repository:** [https://github.com/Sswastik60/NightShiftHackathon](https://github.com/Sswastik60/NightShiftHackathon)
+
+---
+
 ## Development & Attribution
 *The primary development tool for this project was **Tirion**, which generated session logs that are indexed privately outside the repository.*  
 
