@@ -1,0 +1,1607 @@
+{
+  "id": "overnight-2026-12-23",
+  "startedAt": "2026-12-22T19:20:53.170Z",
+  "deadline": "2026-12-23T01:20:53.171Z",
+  "status": "complete",
+  "hours": 6,
+  "intervalMs": 120000,
+  "proofRuns": 20,
+  "recoveries": 0,
+  "results": [
+    {
+      "cycle": 1,
+      "at": "2026-12-22T19:20:56.507Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 2,
+      "at": "2026-12-22T19:22:59.788Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 3,
+      "at": "2026-12-22T19:25:03.082Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 4,
+      "at": "2026-12-22T19:27:06.348Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 5,
+      "at": "2026-12-22T19:29:09.899Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 6,
+      "at": "2026-12-22T19:31:13.165Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 7,
+      "at": "2026-12-22T19:33:16.480Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 8,
+      "at": "2026-12-22T19:35:19.843Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 9,
+      "at": "2026-12-22T19:37:23.122Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 10,
+      "at": "2026-12-22T19:39:26.484Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 11,
+      "at": "2026-12-22T19:41:29.840Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 12,
+      "at": "2026-12-22T19:43:33.228Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 13,
+      "at": "2026-12-22T19:45:38.040Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 14,
+      "at": "2026-12-22T19:47:41.512Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 15,
+      "at": "2026-12-22T19:49:45.164Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 16,
+      "at": "2026-12-22T19:51:48.954Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 17,
+      "at": "2026-12-22T19:53:52.403Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 18,
+      "at": "2026-12-22T19:55:55.802Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 19,
+      "at": "2026-12-22T19:57:59.368Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 20,
+      "at": "2026-12-22T20:00:03.261Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 21,
+      "at": "2026-12-22T20:02:06.606Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 22,
+      "at": "2026-12-22T20:04:10.355Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 23,
+      "at": "2026-12-22T20:06:14.028Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 24,
+      "at": "2026-12-22T20:08:17.934Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 25,
+      "at": "2026-12-22T20:10:21.351Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 26,
+      "at": "2026-12-22T20:12:25.171Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 27,
+      "at": "2026-12-22T20:14:28.615Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 28,
+      "at": "2026-12-22T20:16:32.621Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 29,
+      "at": "2026-12-22T20:18:36.495Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 30,
+      "at": "2026-12-22T20:20:40.358Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 31,
+      "at": "2026-12-22T20:22:44.161Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 32,
+      "at": "2026-12-22T20:24:48.112Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 33,
+      "at": "2026-12-22T20:26:51.689Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 34,
+      "at": "2026-12-22T20:28:55.751Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 35,
+      "at": "2026-12-22T20:30:59.203Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 36,
+      "at": "2026-12-22T20:33:02.627Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 37,
+      "at": "2026-12-22T20:35:06.437Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 38,
+      "at": "2026-12-22T20:37:10.074Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 39,
+      "at": "2026-12-22T20:39:13.715Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 40,
+      "at": "2026-12-22T20:41:17.155Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 41,
+      "at": "2026-12-22T20:43:20.702Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 42,
+      "at": "2026-12-22T20:45:24.400Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 43,
+      "at": "2026-12-22T20:47:27.970Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 44,
+      "at": "2026-12-22T20:49:31.588Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 45,
+      "at": "2026-12-22T20:51:34.979Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 46,
+      "at": "2026-12-22T20:53:38.436Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 47,
+      "at": "2026-12-22T20:55:43.585Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 48,
+      "at": "2026-12-22T20:57:47.145Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 49,
+      "at": "2026-12-22T20:59:50.684Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 50,
+      "at": "2026-12-22T21:01:54.193Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 51,
+      "at": "2026-12-22T21:03:58.637Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 52,
+      "at": "2026-12-22T21:06:02.284Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 53,
+      "at": "2026-12-22T21:08:05.721Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 54,
+      "at": "2026-12-22T21:10:09.137Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 55,
+      "at": "2026-12-22T21:12:12.702Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 56,
+      "at": "2026-12-22T21:14:16.236Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 57,
+      "at": "2026-12-22T21:16:26.943Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 58,
+      "at": "2026-12-22T21:18:30.733Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 59,
+      "at": "2026-12-22T21:20:34.421Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 60,
+      "at": "2026-12-22T21:22:38.547Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 61,
+      "at": "2026-12-22T21:24:42.556Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 62,
+      "at": "2026-12-22T21:26:46.413Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 63,
+      "at": "2026-12-22T21:28:51.121Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 64,
+      "at": "2026-12-22T21:30:55.216Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 65,
+      "at": "2026-12-22T21:32:59.001Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 66,
+      "at": "2026-12-22T21:35:03.453Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 67,
+      "at": "2026-12-22T21:37:07.703Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 68,
+      "at": "2026-12-22T21:39:11.652Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 69,
+      "at": "2026-12-22T21:41:15.537Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 70,
+      "at": "2026-12-22T21:43:18.972Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 71,
+      "at": "2026-12-22T21:45:22.404Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 72,
+      "at": "2026-12-22T21:47:25.779Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 73,
+      "at": "2026-12-22T21:49:29.941Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 74,
+      "at": "2026-12-22T21:51:33.656Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 75,
+      "at": "2026-12-22T21:53:37.899Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 76,
+      "at": "2026-12-22T21:55:41.665Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 77,
+      "at": "2026-12-22T21:57:45.481Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 78,
+      "at": "2026-12-22T21:59:49.337Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 79,
+      "at": "2026-12-22T22:01:52.990Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 80,
+      "at": "2026-12-22T22:03:57.522Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 81,
+      "at": "2026-12-22T22:06:01.198Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 82,
+      "at": "2026-12-22T22:08:04.956Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 83,
+      "at": "2026-12-22T22:10:08.645Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 84,
+      "at": "2026-12-22T22:12:12.327Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 85,
+      "at": "2026-12-22T22:14:15.959Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 86,
+      "at": "2026-12-22T22:16:19.612Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 87,
+      "at": "2026-12-22T22:18:23.289Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 88,
+      "at": "2026-12-22T22:20:27.541Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 89,
+      "at": "2026-12-22T22:22:31.167Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 90,
+      "at": "2026-12-22T22:24:34.767Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 91,
+      "at": "2026-12-22T22:26:38.395Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 92,
+      "at": "2026-12-22T22:28:42.017Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 93,
+      "at": "2026-12-22T22:30:45.984Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 94,
+      "at": "2026-12-22T22:32:49.761Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 95,
+      "at": "2026-12-22T22:34:53.517Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 96,
+      "at": "2026-12-22T22:36:57.771Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 97,
+      "at": "2026-12-22T22:39:01.501Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 98,
+      "at": "2026-12-22T22:41:05.234Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 99,
+      "at": "2026-12-22T22:43:08.882Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 100,
+      "at": "2026-12-22T22:45:12.537Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 101,
+      "at": "2026-12-22T22:47:16.323Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 102,
+      "at": "2026-12-22T22:49:19.930Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 103,
+      "at": "2026-12-22T22:51:23.524Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 104,
+      "at": "2026-12-22T22:53:27.815Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 105,
+      "at": "2026-12-22T22:55:31.478Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 106,
+      "at": "2026-12-22T22:57:35.116Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 107,
+      "at": "2026-12-22T22:59:38.741Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 108,
+      "at": "2026-12-22T23:01:42.384Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 109,
+      "at": "2026-12-22T23:03:46.144Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 110,
+      "at": "2026-12-22T23:05:50.051Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 111,
+      "at": "2026-12-22T23:07:53.679Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 112,
+      "at": "2026-12-22T23:09:57.974Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 113,
+      "at": "2026-12-22T23:12:01.564Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 114,
+      "at": "2026-12-22T23:14:05.220Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 115,
+      "at": "2026-12-22T23:16:08.893Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 116,
+      "at": "2026-12-22T23:18:12.560Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 117,
+      "at": "2026-12-22T23:20:16.261Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 118,
+      "at": "2026-12-22T23:22:19.876Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 119,
+      "at": "2026-12-22T23:24:23.561Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 120,
+      "at": "2026-12-22T23:26:28.292Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 121,
+      "at": "2026-12-22T23:28:31.933Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 122,
+      "at": "2026-12-22T23:30:35.586Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 123,
+      "at": "2026-12-22T23:32:39.199Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 124,
+      "at": "2026-12-22T23:34:42.894Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 125,
+      "at": "2026-12-22T23:36:46.721Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 126,
+      "at": "2026-12-22T23:38:50.486Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 127,
+      "at": "2026-12-22T23:40:54.119Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 128,
+      "at": "2026-12-22T23:42:57.796Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 129,
+      "at": "2026-12-22T23:45:01.489Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 130,
+      "at": "2026-12-22T23:47:05.151Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 131,
+      "at": "2026-12-22T23:49:08.812Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 132,
+      "at": "2026-12-22T23:51:12.461Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 133,
+      "at": "2026-12-22T23:53:16.125Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 134,
+      "at": "2026-12-22T23:55:19.762Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 135,
+      "at": "2026-12-22T23:57:23.435Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 136,
+      "at": "2026-12-22T23:59:27.210Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 137,
+      "at": "2026-12-23T00:01:30.867Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 138,
+      "at": "2026-12-23T00:03:34.522Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 139,
+      "at": "2026-12-23T00:05:38.157Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 140,
+      "at": "2026-12-23T00:07:41.772Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 141,
+      "at": "2026-12-23T00:09:45.614Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 142,
+      "at": "2026-12-23T00:11:49.516Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 143,
+      "at": "2026-12-23T00:13:53.289Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 144,
+      "at": "2026-12-23T00:15:57.012Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 145,
+      "at": "2026-12-23T00:18:00.664Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 146,
+      "at": "2026-12-23T00:20:04.341Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 147,
+      "at": "2026-12-23T00:22:07.985Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 148,
+      "at": "2026-12-23T00:24:11.652Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 149,
+      "at": "2026-12-23T00:26:15.309Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 150,
+      "at": "2026-12-23T00:28:18.957Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 151,
+      "at": "2026-12-23T00:30:22.607Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 152,
+      "at": "2026-12-23T00:32:26.293Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 153,
+      "at": "2026-12-23T00:34:29.964Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 154,
+      "at": "2026-12-23T00:36:33.632Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 155,
+      "at": "2026-12-23T00:38:38.173Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 156,
+      "at": "2026-12-23T00:40:41.892Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 157,
+      "at": "2026-12-23T00:42:45.688Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 158,
+      "at": "2026-12-23T00:44:49.560Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 159,
+      "at": "2026-12-23T00:46:53.184Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 160,
+      "at": "2026-12-23T00:48:56.851Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 161,
+      "at": "2026-12-23T00:51:00.483Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 162,
+      "at": "2026-12-23T00:53:04.188Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 163,
+      "at": "2026-12-23T00:55:07.926Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 164,
+      "at": "2026-12-23T00:57:11.600Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 165,
+      "at": "2026-12-23T00:59:15.257Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 166,
+      "at": "2026-12-23T01:01:20.262Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 167,
+      "at": "2026-12-23T01:03:23.938Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 168,
+      "at": "2026-12-23T01:05:27.601Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 169,
+      "at": "2026-12-23T01:07:31.242Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 170,
+      "at": "2026-12-23T01:09:34.904Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 171,
+      "at": "2026-12-23T01:11:38.562Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 172,
+      "at": "2026-12-23T01:13:42.243Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 173,
+      "at": "2026-12-23T01:15:46.296Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 174,
+      "at": "2026-12-23T01:17:50.130Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 175,
+      "at": "2026-12-23T01:19:53.782Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    },
+    {
+      "cycle": 176,
+      "at": "2026-12-23T01:20:56.857Z",
+      "passed": 20,
+      "total": 20,
+      "decision": "REVIEW",
+      "invoiceDecision": "QUARANTINE"
+    }
+  ],
+  "latest": {
+    "scout": {
+      "payments": {
+        "classification": "flaky",
+        "passed": 3,
+        "total": 6,
+        "observations": [
+          {
+            "ok": true,
+            "delayMs": 0,
+            "message": "Passed",
+            "delay": 0
+          },
+          {
+            "ok": false,
+            "delayMs": 85,
+            "message": "Expected values to be strictly equal:",
+            "delay": 85
+          },
+          {
+            "ok": true,
+            "delayMs": 8,
+            "message": "Passed",
+            "delay": 8
+          },
+          {
+            "ok": false,
+            "delayMs": 95,
+            "message": "Expected values to be strictly equal:",
+            "delay": 95
+          },
+          {
+            "ok": true,
+            "delayMs": 20,
+            "message": "Passed",
+            "delay": 20
+          },
+          {
+            "ok": false,
+            "delayMs": 75,
+            "message": "Expected values to be strictly equal:",
+            "delay": 75
+          }
+        ]
+      },
+      "invoice": {
+        "classification": "deterministic",
+        "passed": 0,
+        "total": 3,
+        "observations": [
+          {
+            "ok": false,
+            "delayMs": 0,
+            "message": "Expected 20, got 21"
+          },
+          {
+            "ok": false,
+            "delayMs": 0,
+            "message": "Expected 20, got 21"
+          },
+          {
+            "ok": false,
+            "delayMs": 0,
+            "message": "Expected 20, got 21"
+          }
+        ]
+      }
+    },
+    "diagnosis": {
+      "eligible": true,
+      "cause": "Latency-dependent flake in payments detected.",
+      "invoiceDecision": "QUARANTINE"
+    },
+    "patch": {
+      "proposed": true,
+      "reason": "Replaced arbitrary 50ms delay with deterministic await on payment.done.",
+      "diff": "- import { setTimeout as delay } from 'node:timers/promises';\n- await delay(50);\n+ await payment.done;"
+    },
+    "verification": {
+      "passed": 20,
+      "total": 20,
+      "observations": [
+        {
+          "ok": true,
+          "delayMs": 0,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 6,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 13,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 19,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 25,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 32,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 38,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 44,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 51,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 57,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 63,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 69,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 76,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 82,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 88,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 95,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 101,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 107,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 114,
+          "message": "Passed"
+        },
+        {
+          "ok": true,
+          "delayMs": 120,
+          "message": "Passed"
+        }
+      ],
+      "decision": "REVIEW"
+    }
+  },
+  "completedAt": "2026-12-23T01:20:56.858Z"
+}

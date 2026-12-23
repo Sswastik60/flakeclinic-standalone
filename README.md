@@ -156,9 +156,10 @@ Live public project: **[sonarcloud.io — `Sswastik60_flakeclinic-standalone` (`
 |---|---|---|
 | **1. Public GitHub repo** started during hackathon + README explaining agents & how to run | ✅ **Ready** | This repository (`Sswastik60/flakeclinic-standalone`), Sections 3–7 |
 | **2. SonarQube Cloud link** with Quality Gate **passing** on `main` | ✅ **Passed** | [SonarQube Cloud `main`](https://sonarcloud.io/summary/new_code?id=Sswastik60_flakeclinic-standalone&branch=main) — `0` issues, `0.0%` duplication |
-| **3. Autonomous 6+ hour run log** during the hackathon | ✅ **Complete (`6h 0m 3s`)** | [`proof-runs/overnight-2026-12-23/`](proof-runs/overnight-2026-12-23/SUMMARY.md) — `2026-12-22T19:20:53Z` → `2026-12-23T01:20:56Z`, single PID `9536`, **`176` cycles (`3,520` isolated probes)**, **`0` anomalies**, `0` restarts, max gap `130.71 s`. Companion backup watch also completed **`06:12:07`** (`238` batches, `4,760/4,760` passed). |
-| **4. Demo video ≤ 3:00** showing Tirion building it, agents at work & pull-the-plug test | ⏳ **Draft ready (`2:00`)** | Hook (`30s`) + live site (`31s`) + Tirion build (`26s`) + `cache-store` diff (`10.5s`) + `SIGKILL` recovery (`22.5s`) trimmed cleanly; final morning `clip4` (`~35–45s` showing completed 6h log + SonarCloud Passed) brings total to **`~2:40–2:45`** (< `3:00`). |
-| **5. Feedback form** on Tirion and Omega | ✅ **Drafted** | Grounded notes below (submitted manually via the official hackathon form). |
+| **3. Autonomous 6+ hour run log** during the hackathon | ✅ **Complete (`6h 0m 3s`)** | [`runs/overnight-2026-12-23/`](runs/overnight-2026-12-23/SUMMARY.md) *(mirrored at [`proof-runs/overnight-2026-12-23/`](proof-runs/overnight-2026-12-23/SUMMARY.md))* — `2026-12-22T19:20:53Z` → `2026-12-23T01:20:56Z`, single PID `9536`, **`176` cycles (`3,520` isolated probes)**, **`0` anomalies**, `0` restarts, max gap `130.71 s`. Companion backup watch also completed **`06:12:07`** (`238` batches, `4,760/4,760` passed). |
+| **4. Demo video ≤ 3:00** showing Tirion building it, agents at work & pull-the-plug test | ✅ **Ready (`2:37.7`)** | `1920×1080` `30 fps` final demo covering the 50 ms hook, Tirion build + `git log`, 6-stage pipeline, seeded demo shift, 6h run log, Run A/B honest comparison, SonarQube Cloud `Passed`, and live `SIGKILL` recovery. |
+| **5. Feedback form** on Tirion and Omega | ✅ **Drafted** | Grounded notes in Section 8 (submitted manually via the official hackathon form). |
+| **Bonus: Morning Report** | ✅ **Ready** | [`MORNING_REPORT.md`](MORNING_REPORT.md) — honest handover covering wins, held misses, quarantined bugs, manual fixes, and crash recovery. |
 
 ---
 
@@ -195,6 +196,17 @@ node src/cli.mjs run --dir runs/plug-demo --hours 0 --proof 4 --stall
 - **Tirion — What's missing:** A unified cross-workspace shift timeline connecting diagnosis, worktree diff, commit hash, and verification results.
 - **Omega — What worked:** Atomic `omega-<cycle>.json` checkpoints enabled clean `SIGKILL` recovery in a brand-new PID while skipping already-completed steps (`scout`, `diagnose`, `prepare`).
 - **Omega — What's hard / missing:** Proving skipped work required cross-checking raw checkpoints, logs, and PIDs manually; a built-in shareable recovery timeline would make recovery effortless to inspect.
+
+---
+
+## 9. AI Tools Used
+
+In accordance with hackathon rules, here are all AI tools used during the project:
+
+- **Tirion (primary development tool):** Generated the `FlakeClinic-Standalone` core bench, agents, Omega workflow, shift runner, and CLI across 11 linked recorded sessions (`dce6133`, `3bd925d`, `d27edb2`), plus live flaky-test diagnosis and repair on the seeded demo repo.
+- **OpenAI Codex / Antigravity:** Assisted with orchestration, local test validation, debugging/refining generated code drafts, SonarQube fix review, README/diagram editing, and FFmpeg/HyperFrames demo video assembly.
+- **Microsoft Edge TTS (`en-US-BrianNeural`):** Generated narration audio for the demo video (with `faster-whisper` used strictly for caption sync verification).
+- **SonarQube Cloud:** Static code analysis and quality gate enforcement on `main` (not generative AI).
 
 ---
 
